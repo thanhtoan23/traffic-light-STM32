@@ -1,0 +1,11 @@
+fsm_config_state.c:19:13:validate_config_values	4	static
+fsm_config_state.c:38:13:handle_exit_config_by_btn1	8	static
+fsm_config_state.c:54:13:handle_adjust_preview	16	static
+fsm_config_state.c:85:13:handle_next_step_or_finish	8	static
+fsm_config_state.c:140:6:fsm_fixedred_state	8	static
+fsm_config_state.c:150:6:blink_red_trafficlight	8	static
+fsm_config_state.c:162:6:fsm_fixedyellow_state	8	static
+fsm_config_state.c:172:6:blink_yellow_trafficlight	8	static
+fsm_config_state.c:183:6:fsm_fixedgreen_state	8	static
+fsm_config_state.c:193:6:blink_green_trafficlight	8	static
+fsm_config_state.c:209:6:ui_show_config_screen	16	static

@@ -1,0 +1,4 @@
+button.c:33:6:getKeyInput	16	static
+button.c:75:5:is_button_pressed	16	static
+button.c:84:5:is_button_long_pressed	16	static
+button.c:93:5:is_button_hold	16	static

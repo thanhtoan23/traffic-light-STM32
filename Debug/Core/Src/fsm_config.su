@@ -1,0 +1,5 @@
+fsm_config.c:6:13:validate_config_values	4	static
+fsm_config.c:18:13:lcd_draw_config_screen	16	static
+fsm_config.c:91:13:adjust_value	24	static
+fsm_config.c:111:6:fsm_config	8	static
+fsm_config.c:155:6:blink_config_light	16	static

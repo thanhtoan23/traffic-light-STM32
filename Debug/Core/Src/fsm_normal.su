@@ -1,0 +1,5 @@
+fsm_normal.c:6:6:set_led_dir1	16	static
+fsm_normal.c:34:6:set_led_dir2	16	static
+fsm_normal.c:62:13:lcd_draw_normal_screen	16	static
+fsm_normal.c:124:6:fsm_mode	8	static
+fsm_normal.c:161:6:fsm_normal	16	static

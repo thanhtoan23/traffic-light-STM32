@@ -1,0 +1,10 @@
+lcd_display.c:10:6:lcd_send_cmd	32	static
+lcd_display.c:23:6:lcd_send_data	32	static
+lcd_display.c:36:6:lcd_init	8	static
+lcd_display.c:53:6:lcd_send_string	16	static
+lcd_display.c:58:6:lcd_clear_display	8	static
+lcd_display.c:63:6:lcd_goto_XY	24	static
+lcd_display.c:81:6:lcd_send_number	16	static
+lcd_display.c:95:6:updateLCDBuffer_Auto	16	static
+lcd_display.c:157:6:updateLCDBuffer_Config	16	static
+lcd_display.c:221:6:updateLCDBuffer	8	static

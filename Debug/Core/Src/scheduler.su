@@ -1,0 +1,7 @@
+scheduler.c:15:13:SCH_Delete_Task_at_Index	32	static
+scheduler.c:35:6:SCH_Init	16	static
+scheduler.c:46:6:SCH_Add_Task	48	static
+scheduler.c:76:6:SCH_Update	4	static
+scheduler.c:83:6:SCH_Dispatch_Tasks	24	static
+scheduler.c:109:6:SCH_Delete_Task	24	static
+scheduler.c:118:6:HAL_TIM_PeriodElapsedCallback	16	static
