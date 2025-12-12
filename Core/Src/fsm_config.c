@@ -45,7 +45,7 @@ static void lcd_draw_config_screen(void) {
     lcd_clear_display();
 
     lcd_goto_XY(0, 0);
-    lcd_send_string("CONFIG ");
+    lcd_send_string("CCONFIG ");
 
     switch (g_config_item) {
     case CONFIG_ITEM_RED:

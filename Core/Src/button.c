@@ -4,7 +4,7 @@
 #define PRESSED_STATE GPIO_PIN_RESET
 
 #define LONG_PRESS_TIME_COUNT       100
-#define AUTO_INCREASE_TIME_COUNT    50
+#define AUTO_INCREASE_TIME_COUNT    20
 
 static GPIO_TypeDef* button_port[BUTTON_COUNT] = {
     BUT1_GPIO_Port,

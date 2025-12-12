@@ -7,23 +7,23 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
   1 .text         00003788  0800010c  0800010c  0001010c  2**2
                   CONTENTS, ALLOC, LOAD, READONLY, CODE
-  2 .rodata       000000b8  08003894  08003894  00013894  2**2
+  2 .rodata       000000bc  08003894  08003894  00013894  2**2
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
-  3 .ARM.extab    00000000  0800394c  0800394c  00020064  2**0
+  3 .ARM.extab    00000000  08003950  08003950  00020064  2**0
                   CONTENTS
-  4 .ARM          00000000  0800394c  0800394c  00020064  2**0
+  4 .ARM          00000000  08003950  08003950  00020064  2**0
                   CONTENTS
-  5 .preinit_array 00000000  0800394c  0800394c  00020064  2**0
+  5 .preinit_array 00000000  08003950  08003950  00020064  2**0
                   CONTENTS, ALLOC, LOAD, DATA
-  6 .init_array   00000004  0800394c  0800394c  0001394c  2**2
+  6 .init_array   00000004  08003950  08003950  00013950  2**2
                   CONTENTS, ALLOC, LOAD, DATA
-  7 .fini_array   00000004  08003950  08003950  00013950  2**2
+  7 .fini_array   00000004  08003954  08003954  00013954  2**2
                   CONTENTS, ALLOC, LOAD, DATA
-  8 .data         00000064  20000000  08003954  00020000  2**2
+  8 .data         00000064  20000000  08003958  00020000  2**2
                   CONTENTS, ALLOC, LOAD, DATA
-  9 .bss          00000424  20000064  080039b8  00020064  2**2
+  9 .bss          00000424  20000064  080039bc  00020064  2**2
                   ALLOC
- 10 ._user_heap_stack 00000600  20000488  080039b8  00020488  2**0
+ 10 ._user_heap_stack 00000600  20000488  080039bc  00020488  2**0
                   ALLOC
  11 .ARM.attributes 00000029  00000000  00000000  00020064  2**0
                   CONTENTS, READONLY
@@ -233,7 +233,7 @@ void getKeyInput(void) {
                             auto_inc_counter[i] = AUTO_INCREASE_TIME_COUNT;
  8000282:	4a22      	ldr	r2, [pc, #136]	; (800030c <getKeyInput+0x1c0>)
  8000284:	687b      	ldr	r3, [r7, #4]
- 8000286:	2132      	movs	r1, #50	; 0x32
+ 8000286:	2114      	movs	r1, #20
  8000288:	f842 1023 	str.w	r1, [r2, r3, lsl #2]
  800028c:	e01e      	b.n	80002cc <getKeyInput+0x180>
                         }
@@ -266,7 +266,7 @@ void getKeyInput(void) {
                                 auto_inc_counter[i] = AUTO_INCREASE_TIME_COUNT;
  80002c2:	4a12      	ldr	r2, [pc, #72]	; (800030c <getKeyInput+0x1c0>)
  80002c4:	687b      	ldr	r3, [r7, #4]
- 80002c6:	2132      	movs	r1, #50	; 0x32
+ 80002c6:	2114      	movs	r1, #20
  80002c8:	f842 1023 	str.w	r1, [r2, r3, lsl #2]
     for (int i = 0; i < BUTTON_COUNT; i++) {
  80002cc:	687b      	ldr	r3, [r7, #4]
@@ -572,7 +572,7 @@ static void lcd_draw_config_screen(void) {
  80004a6:	2100      	movs	r1, #0
  80004a8:	2000      	movs	r0, #0
  80004aa:	f000 fd3b 	bl	8000f24 <lcd_goto_XY>
-    lcd_send_string("CONFIG ");
+    lcd_send_string("CCONFIG ");
  80004ae:	483c      	ldr	r0, [pc, #240]	; (80005a0 <lcd_draw_config_screen+0x168>)
  80004b0:	f000 fd1c 	bl	8000eec <lcd_send_string>
 
@@ -719,14 +719,14 @@ static void lcd_draw_config_screen(void) {
  800059c:	080038c4 	.word	0x080038c4
  80005a0:	080038d0 	.word	0x080038d0
  80005a4:	200000c1 	.word	0x200000c1
- 80005a8:	080038d8 	.word	0x080038d8
- 80005ac:	080038e0 	.word	0x080038e0
- 80005b0:	080038e8 	.word	0x080038e8
- 80005b4:	080038f0 	.word	0x080038f0
- 80005b8:	080038f8 	.word	0x080038f8
+ 80005a8:	080038dc 	.word	0x080038dc
+ 80005ac:	080038e4 	.word	0x080038e4
+ 80005b0:	080038ec 	.word	0x080038ec
+ 80005b4:	080038f4 	.word	0x080038f4
+ 80005b8:	080038fc 	.word	0x080038fc
  80005bc:	20000054 	.word	0x20000054
  80005c0:	cccccccd 	.word	0xcccccccd
- 80005c4:	08003900 	.word	0x08003900
+ 80005c4:	08003904 	.word	0x08003904
 
 080005c8 <adjust_value>:
 
@@ -1471,10 +1471,10 @@ static void lcd_draw_normal_screen(void)
  8000a64:	2000004c 	.word	0x2000004c
  8000a68:	200000c3 	.word	0x200000c3
  8000a6c:	20000050 	.word	0x20000050
- 8000a70:	08003904 	.word	0x08003904
- 8000a74:	08003918 	.word	0x08003918
+ 8000a70:	08003908 	.word	0x08003908
+ 8000a74:	0800391c 	.word	0x0800391c
  8000a78:	cccccccd 	.word	0xcccccccd
- 8000a7c:	0800391c 	.word	0x0800391c
+ 8000a7c:	08003920 	.word	0x08003920
 
 08000a80 <fsm_mode>:
 
@@ -3966,7 +3966,7 @@ LoopFillZerobss:
   ldr r1, =_edata
  8001870:	20000064 	.word	0x20000064
   ldr r2, =_sidata
- 8001874:	08003954 	.word	0x08003954
+ 8001874:	08003958 	.word	0x08003958
   ldr r2, =_sbss
  8001878:	20000064 	.word	0x20000064
   ldr r4, =_ebss
@@ -7887,7 +7887,7 @@ if (((RCC_ClkInitStruct->ClockType) & RCC_CLOCKTYPE_PCLK1) == RCC_CLOCKTYPE_PCLK
  8002f0a:	bf00      	nop
  8002f0c:	40022000 	.word	0x40022000
  8002f10:	40021000 	.word	0x40021000
- 8002f14:	08003920 	.word	0x08003920
+ 8002f14:	08003924 	.word	0x08003924
  8002f18:	20000058 	.word	0x20000058
  8002f1c:	2000005c 	.word	0x2000005c
 
@@ -8022,8 +8022,8 @@ uint32_t HAL_RCC_GetSysClockFreq(void)
  8002fb2:	bf00      	nop
  8002fb4:	40021000 	.word	0x40021000
  8002fb8:	007a1200 	.word	0x007a1200
- 8002fbc:	08003938 	.word	0x08003938
- 8002fc0:	08003948 	.word	0x08003948
+ 8002fbc:	0800393c 	.word	0x0800393c
+ 8002fc0:	0800394c 	.word	0x0800394c
  8002fc4:	003d0900 	.word	0x003d0900
 
 08002fc8 <HAL_RCC_GetHCLKFreq>:
@@ -8069,7 +8069,7 @@ uint32_t HAL_RCC_GetPCLK1Freq(void)
  8002ff8:	4618      	mov	r0, r3
  8002ffa:	bd80      	pop	{r7, pc}
  8002ffc:	40021000 	.word	0x40021000
- 8003000:	08003930 	.word	0x08003930
+ 8003000:	08003934 	.word	0x08003934
 
 08003004 <RCC_Delay>:
   * @brief  This function provides delay (in milliseconds) based on CPU cycles method.
@@ -9674,10 +9674,10 @@ __weak void HAL_TIMEx_BreakCallback(TIM_HandleTypeDef *htim)
  8003856:	4798      	blx	r3
  8003858:	3601      	adds	r6, #1
  800385a:	e7f2      	b.n	8003842 <__libc_init_array+0x1e>
- 800385c:	0800394c 	.word	0x0800394c
- 8003860:	0800394c 	.word	0x0800394c
- 8003864:	0800394c 	.word	0x0800394c
- 8003868:	08003950 	.word	0x08003950
+ 800385c:	08003950 	.word	0x08003950
+ 8003860:	08003950 	.word	0x08003950
+ 8003864:	08003950 	.word	0x08003950
+ 8003868:	08003954 	.word	0x08003954
 
 0800386c <memset>:
  800386c:	4603      	mov	r3, r0

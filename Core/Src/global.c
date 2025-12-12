@@ -10,9 +10,9 @@ Color_t       g_color_dir1 = GREEN;
 Color_t       g_color_dir2 = RED;
 
 TimeTriple_t  g_time_cfg = {
-    .red    = 5,   // R
-    .yellow = 2,   // Y
-    .green  = 3    // G
+    .red    = 8,   // R
+    .yellow = 3,   // Y
+    .green  = 5    // G
 };
 TimeTriple_t  g_time_runtime1 = {
     .red    = 5,
